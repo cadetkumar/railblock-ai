@@ -1,0 +1,21 @@
+{
+  "categorical_features": [
+    "department",
+    "assetType",
+    "taskType"
+  ],
+  "numeric_features": [
+    "severity",
+    "assetCriticality",
+    "conditionScore",
+    "overdueDays",
+    "assetAgeDays",
+    "daysSinceLastMaintenance",
+    "daysUntilDue",
+    "estimatedDurationMinutes",
+    "previousMaintenanceCount"
+  ],
+  "boolean_features": [
+    "safetyCritical"
+  ]
+}

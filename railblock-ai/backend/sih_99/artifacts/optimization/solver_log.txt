@@ -1,0 +1,22 @@
+============================================================
+OR-Tools CP-SAT Maintenance Block Optimizer — Solver Log
+============================================================
+
+Solver status       : FEASIBLE
+Objective value     : 2530090
+Best bound          : 8222959
+Solve time (s)      : 61.099
+Conflicts           : 0
+Branches            : 197026
+
+Total tasks         : 4612
+Scheduled tasks     : 2285
+Unscheduled tasks   : 2327
+Total blocks        : 1987
+Consolidation ratio : 1.15
+Average priority    : 62.49
+Total conflict cost : 530910.2
+
+Validation result   : PASSED
+
+============================================================

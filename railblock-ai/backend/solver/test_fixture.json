@@ -1,0 +1,19 @@
+{
+  "tasks": [
+    {"taskId":"A","duration":60,"priorityScore":100,"safetyCritical":false,"assetCriticality":5},
+    {"taskId":"B","duration":30,"priorityScore":70,"safetyCritical":false,"assetCriticality":5},
+    {"taskId":"C","duration":30,"priorityScore":70,"safetyCritical":false,"assetCriticality":5}
+  ],
+  "blocks": [
+    {"blockId":"B1","duration":60,"sectionId":"S1","trackId":"T1","startTime":"2026-09-10T06:00:00Z","endTime":"2026-09-10T07:00:00Z"}
+  ],
+  "feasiblePairs": [
+    {"taskId":"A","blockId":"B1","resourceIds":[]},
+    {"taskId":"B","blockId":"B1","resourceIds":[]},
+    {"taskId":"C","blockId":"B1","resourceIds":[]}
+  ],
+  "conflictingBlocks": [],
+  "resourceCapacities": [],
+  "weights": {"priority":0.40,"criticalCoverage":0.25,"assetCriticality":0.15,"blockCountPenalty":0.05,"unusedCapacityPenalty":0.05},
+  "timeLimitSeconds": 10
+}

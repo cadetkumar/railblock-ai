@@ -1,0 +1,12 @@
+# Synthetic prototype data — not live Indian Railways data.
+sectionId,sectionName,fromStation,toStation,division,zone,distanceKm,numberOfTracks,electrified,active
+SEC-001,Dahisar Road-Sarpur,Dahisar Road,Sarpur,Ahmedabad,Western Railway,34,2,true,true
+SEC-002,Dahisar Road-Tunpur,Dahisar Road,Tunpur,Chennai,Southern Railway,45,2,true,true
+SEC-003,Nandpur-Tunpur,Nandpur,Tunpur,Sealdah,South Eastern Railway,106,1,true,true
+SEC-004,Dahisar Road-Kalvara,Dahisar Road,Kalvara,Mumbai,Central Railway,93,2,false,true
+SEC-005,Nandpur-Chinchwad Nagar,Nandpur,Chinchwad Nagar,Chennai,Southern Railway,84,2,false,true
+SEC-006,Tunpur-Dahisar Road,Tunpur,Dahisar Road,Delhi,Northern Railway,55,3,true,true
+SEC-007,Kelvad-Raighat,Kelvad,Raighat,Mumbai,Central Railway,101,1,true,true
+SEC-008,Dahisar Road-Tunpur,Dahisar Road,Tunpur,Chennai,Southern Railway,38,3,true,true
+SEC-009,Phulwadi-Sarpur,Phulwadi,Sarpur,Chennai,Southern Railway,107,1,true,true
+SEC-010,Marghat-Khatav Road,Marghat,Khatav Road,Mumbai,Central Railway,29,3,true,true
